@@ -41,8 +41,8 @@ It treats `[]float64` as a vector, thus `[]float64` is a main argument of most f
 		so addition, multiplication, ... between vectors are not defined.
 go package name: vector
 
-This is a procedural API for dealing with mathematical vectors.
-It treats `[]float64` as a vector, thus `[]float64` is a main argument of most functions in this package.
+This is a **procedural API** for dealing with **mathematical vectors**.
+It treats **`[]float64` as a vector**, thus `[]float64` is a main argument of most functions in this package.
 
 ### Naming convention
 1. Applies to Go standard:
