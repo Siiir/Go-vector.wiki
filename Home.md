@@ -5,9 +5,9 @@ It treats `[]float64` as a vector, thus `[]float64` is a main argument of most f
 
 ### Naming convention
 1. Applies to Go standard:
-	UpperCamelCase for API
-	and lowerCamelCase for internal implementation
-	...
+	*UpperCamelCase for API
+	*lowerCamelCase for internal implementation
+	*...
 	
 2. My own for go libraries since 2022-05:
 	1. Prefix "Unchecked"
@@ -32,9 +32,9 @@ It treats `[]float64` as a vector, thus `[]float64` is a main argument of most f
 		make nil-check on returned value.
 		* It's usually medium level of abstraction.
 	4. No prefix
-		* It targets unaware end API users.
+		* It targets unaware end users of an API.
 		* Getting the second returned value `impossible`=`true`
-		is a clear sign that in narrow mathematical context, that
+		is a clear sign that in narrow mathematical definition, that
 		is commonly known, this operation on given arguments is undefined.
 		* In this library it is usually because `len(vec1)!=len(vec2)`,
 		so addition, multiplication, ... between vectors are not defined.
