@@ -37,5 +37,5 @@ It treats `[]float64` as a vector, thus `[]float64` is a main argument of most f
 		* Getting the second returned value _impossible_ == `true`
 		is a clear sign that in narrow mathematical definition, which
 		is commonly known, this operation on given arguments is undefined.
-		* In this library, it is usually because `len(vec1)!=len(vec2)`,
+		* In this library, it is usually because `len(vec1) != len(vec2)`,
 		so addition, multiplication, ... between vectors are not defined.
