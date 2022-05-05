@@ -10,7 +10,7 @@ It treats `[]float64` as a vector, thus `[]float64` is a main argument of most f
 	* lowerCamelCase for internal implementation
 	* ...
 	
-2. My own for go libraries since 2022-05:
+2. My own naming for go libraries since 2022-05:
 	1. Prefix "Unchecked"
 		* function expects correct values and may panic
 		or misbehave if wrong ones are supplied.
@@ -19,7 +19,7 @@ It treats `[]float64` as a vector, thus `[]float64` is a main argument of most f
 		* It is weak form of function with larger domain
 		than mathematician would expect.
 		* It accepts abnormal arguments and treats
-		them intuitively by extending context.
+		them intuitively by extending context.  
 		Eg.: Forcing operation on slices with different
 		length the missing values in shorter slice
 		are assumed to be zeros.
@@ -34,8 +34,8 @@ It treats `[]float64` as a vector, thus `[]float64` is a main argument of most f
 		* It's usually medium level of abstraction.
 	4. No prefix
 		* It targets unaware end users of an API.
-		* Getting the second returned value `impossible`=`true`
-		is a clear sign that in narrow mathematical definition, that
+		* Getting the second returned value _impossible_ == `true`
+		is a clear sign that in narrow mathematical definition, which
 		is commonly known, this operation on given arguments is undefined.
 		* In this library, it is usually because `len(vec1)!=len(vec2)`,
 		so addition, multiplication, ... between vectors are not defined.
