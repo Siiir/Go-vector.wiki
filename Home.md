@@ -1,13 +1,14 @@
 # Go package: vector
 
+## Short description
 This is a procedural API for dealing with mathematical vectors.
 It treats `[]float64` as a vector, thus `[]float64` is a main argument of most functions in this package.
 
-### Naming convention
+## Naming convention
 1. Applies to Go standard:
-	*UpperCamelCase for API
-	*lowerCamelCase for internal implementation
-	*...
+	* UpperCamelCase for API
+	* lowerCamelCase for internal implementation
+	* ...
 	
 2. My own for go libraries since 2022-05:
 	1. Prefix "Unchecked"
@@ -36,5 +37,5 @@ It treats `[]float64` as a vector, thus `[]float64` is a main argument of most f
 		* Getting the second returned value `impossible`=`true`
 		is a clear sign that in narrow mathematical definition, that
 		is commonly known, this operation on given arguments is undefined.
-		* In this library it is usually because `len(vec1)!=len(vec2)`,
+		* In this library, it is usually because `len(vec1)!=len(vec2)`,
 		so addition, multiplication, ... between vectors are not defined.
